@@ -1,0 +1,13 @@
+{
+  "name": "mini-social-media",
+  "version": "1.0.0",
+  "description": "A responsive mini social media platform built with Express and vanilla JavaScript",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "comment-1",
+    "postId": "post-1",
+    "userId": "user-2",
+    "text": "This feels so polished and warm.",
+    "createdAt": "2026-06-30T09:40:00.000Z"
+  },
+  {
+    "id": "comment-1782881399265",
+    "postId": "post-1782881399254",
+    "userId": "user-1782881399130",
+    "text": "Verification comment",
+    "createdAt": "2026-07-01T04:49:59.265Z"
+  },
+  {
+    "id": "comment-1782881496954",
+    "postId": "post-1782881399254",
+    "userId": "user-1782881485847",
+    "text": "Hello",
+    "createdAt": "2026-07-01T04:51:36.954Z"
+  }
+]

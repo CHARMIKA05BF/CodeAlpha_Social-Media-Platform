@@ -1,0 +1,38 @@
+[
+  {
+    "id": "user-1",
+    "name": "Maya Chen",
+    "username": "maya",
+    "email": "maya@example.com",
+    "bio": "Product designer crafting calm digital spaces.",
+    "avatar": "MC"
+  },
+  {
+    "id": "user-2",
+    "name": "Luca Rivera",
+    "username": "luca",
+    "email": "luca@example.com",
+    "bio": "Street photographer chasing golden-hour stories.",
+    "avatar": "LR"
+  },
+  {
+    "id": "user-3",
+    "name": "Anika Patel",
+    "username": "anika",
+    "email": "anika@example.com",
+    "bio": "Passionate about wellness and vibrant communities.",
+    "avatar": "AP"
+  },
+  {
+    "id": "user-1782881399130",
+    "name": "Test User",
+    "username": "testuser001",
+    "email": "test001@example.com",
+    "bio": "Verification account",
+    "avatar": "TE",
+    "joinedAt": "2026-07-01T04:49:59.130Z",
+    "lastLoginAt": "2026-07-01T04:49:59.244Z",
+    "isActive": true,
+    "loginCount": 2
+  }
+]

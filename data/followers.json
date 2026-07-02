@@ -1,0 +1,27 @@
+[
+  {
+    "id": "follow-1",
+    "followerId": "user-2",
+    "followingId": "user-1"
+  },
+  {
+    "id": "follow-2",
+    "followerId": "user-3",
+    "followingId": "user-1"
+  },
+  {
+    "id": "follow-1782881531521",
+    "followerId": "user-1782881485847",
+    "followingId": "user-2"
+  },
+  {
+    "id": "follow-1782881533113",
+    "followerId": "user-1782881485847",
+    "followingId": "user-3"
+  },
+  {
+    "id": "follow-1782881534772",
+    "followerId": "user-1782881485847",
+    "followingId": "user-1782881399130"
+  }
+]

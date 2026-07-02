@@ -1,0 +1,38 @@
+[
+  {
+    "id": "post-1782881504688",
+    "userId": "user-1782881485847",
+    "content": "Hello",
+    "createdAt": "2026-07-01T04:51:44.688Z",
+    "likes": []
+  },
+  {
+    "id": "post-1782881399254",
+    "userId": "user-1782881399130",
+    "content": "Verification post from API",
+    "createdAt": "2026-07-01T04:49:59.254Z",
+    "likes": [
+      "user-1782881399130",
+      "user-1782881485847"
+    ]
+  },
+  {
+    "id": "post-1",
+    "userId": "user-1",
+    "content": "Just launched a dreamy new landing page concept. Loving the balance of bold color and calm whitespace.",
+    "createdAt": "2026-06-30T09:15:00.000Z",
+    "likes": [
+      "user-2",
+      "user-3"
+    ]
+  },
+  {
+    "id": "post-2",
+    "userId": "user-2",
+    "content": "Golden hour in the city never disappoints. What would your perfect weekend look like?",
+    "createdAt": "2026-06-30T12:30:00.000Z",
+    "likes": [
+      "user-1"
+    ]
+  }
+]
